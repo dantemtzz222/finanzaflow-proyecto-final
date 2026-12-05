@@ -65,7 +65,7 @@ export default function Footer() {
                 <span>Integrantes</span>
               </div>
               <p className="mt-1.5 text-xs font-medium leading-relaxed text-[#1E1B4B]">
-                Dante Martínez, Viviana Galaviz y Laura Mariana Garcia
+                Dante Martínez Ruíz, Laura Mariana Macías García y Viviana Jacqueline Galaviz Cortés
               </p>
             </div>
 
