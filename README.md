@@ -26,7 +26,7 @@ Los gastos de transporte, alimentación y materiales escolares suelen hacerse en
 | --- | --- |
 | **Dante Martínez Ruíz** | Arquitectura inicial, navegación, contexto financiero, almacenamiento local, pie de página institucional y configuración inicial del despliegue. |
 | **Laura Mariana Macías García** | Formulario de movimientos, validaciones, historial, búsqueda, filtros, eliminación con confirmación y evidencias de sus módulos. |
-| **Viviana Jacqueline Galaviz Cortés** | Dashboard, gráficas, comparativa mensual, metas de ahorro, abonos, pruebas de integración y documentación técnica final. |
+| **Viviana Jacqueline Galaviz Cortés** | Dashboard, gráficas, comparativa mensual, metas de ahorro, abonos, pruebas de integración. |
 
 ### Commits del equipo
 
@@ -39,8 +39,6 @@ Los gastos de transporte, alimentación y materiales escolares suelen hacerse en
 | Laura Mariana Macías García | [`d1193a6`](https://github.com/dantemtzz222/finanzaflow-proyecto-final/commit/d1193a64817999295801e895a9090740eed9ea2b) | Historial de movimientos y filtros. |
 | Viviana Jacqueline Galaviz Cortés | [`f0730a54`](https://github.com/dantemtzz222/finanzaflow-proyecto-final/commit/f0730a5467e4f25ead2612d470df2a62d5ebebb5) | Resumen financiero y gráfica de gastos. |
 | Viviana Jacqueline Galaviz Cortés | [`7ca9a07`](https://github.com/dantemtzz222/finanzaflow-proyecto-final/commit/7ca9a079d285669ec524f954720495ead769f6f7) | Metas de ahorro y abonos. |
-
-GitHub vincula los commits de Laura a [`@lau-maciass`](https://github.com/lau-maciass) y los de Viviana a [`@vivianagalaviz`](https://github.com/vivianagalaviz). Los commits de Dante figuran con el nombre de Git «Dante Martinez», sin un perfil vinculado en el historial público.
 
 ## 5. Tecnologías utilizadas
 
@@ -60,29 +58,15 @@ Las versiones de las dependencias se consultaron en [`package.json`](package.jso
 
 ## 6. Herramientas de inteligencia artificial utilizadas
 
-| Herramienta | Uso durante el desarrollo |
-| --- | --- |
-| ChatGPT | Organización del trabajo, planificación, preparación de prompts y revisión de actividades. |
-| Codex | Diagnóstico, implementación y pruebas del Dashboard y las metas de ahorro de Viviana. |
-| Claude Code | Diagnóstico, implementación y pruebas del formulario y el historial de Laura. |
+| Herramienta |
+| --- |
+| ChatGPT |
+| Codex |
+| Claude Code | 
 
-Estas herramientas se usaron como apoyo durante el desarrollo. Las funciones de FinanzaFlow se ejecutan con la lógica del proyecto, sin un módulo de IA integrado.
+Estas herramientas se usaron como apoyo durante el desarrollo.
 
-## 7. Prompts principales utilizados
-
-| Etapa | Resumen del prompt | Resultado |
-| --- | --- | --- |
-| Diagnóstico inicial | Revisar Git, las dependencias y el contexto financiero antes de hacer cambios. | Se identificaron los archivos asignados, las funciones disponibles y los módulos que faltaba completar. |
-| Formulario de ingresos y gastos | Crear el registro con categorías según el tipo, validaciones, confirmación y control de envíos repetidos. | Se completó el formulario y se probó el alta de movimientos. |
-| Historial y filtros | Mostrar los movimientos por fecha, combinar búsqueda y filtros y pedir confirmación antes de eliminar. | Se completó el historial, incluidos sus estados vacíos. |
-| Dashboard y gráficas | Mostrar las cifras acumuladas, agrupar los gastos y comparar ingresos y gastos del mes local. | Se añadieron las gráficas, los movimientos recientes ordenados y el resumen de metas activas. |
-| Metas de ahorro y abonos | Crear metas, validar montos y fechas, registrar abonos y mostrar el progreso al centavo. | Se completaron los formularios, el resumen de ahorro y los estados de meta activa y completada. |
-| Integración y pruebas | Recorrer los cuatro módulos con datos ficticios y comprobar la persistencia, la consola y la vista móvil. | Se validó el flujo local y se comprobó la versión pública en Vercel. |
-| Documentación final | Reunir las aportaciones, organizar nueve capturas y comprobar el pie de página con los nombres confirmados. | Se preparó el README y se actualizaron las capturas que mostraban los nombres anteriores. |
-
-Durante las pruebas se aclaró el mensaje para montos como `1e3`, se bloqueó el doble envío del formulario y se ajustó el encabezado del historial para pantallas móviles. En metas se corrigió el cálculo del último abono para cerrar con precisión de centavos. En la prueba, **$0.05 + $0.16** se guardó como **$0.21** y la meta llegó al 100 %.
-
-## 8. Funcionalidades principales
+## 7. Funcionalidades principales
 
 - **Dashboard.** Muestra el balance acumulado, los ingresos y los gastos. Incluye una gráfica de gastos por categoría, una comparativa de ingresos y gastos del mes local, los tres movimientos más recientes y el avance de las metas activas.
 - **Registrar movimiento.** Permite elegir ingreso o gasto y capturar concepto, monto en MXN, categoría, fecha y una nota opcional. Valida los datos y muestra una confirmación al registrar el movimiento.
@@ -91,11 +75,11 @@ Durante las pruebas se aclaró el mensaje para montos como `1e3`, se bloqueó el
 
 La navegación usa una barra de opciones en escritorio y un menú desplegable en celular. El contexto financiero comparte los datos entre las cuatro pantallas.
 
-Los movimientos y las metas se guardan en `localStorage` de cada navegador. Se conservan al recargar y cada navegador y dispositivo mantiene sus propios datos, sin base de datos central ni sincronización entre dispositivos. Los abonos aumentan únicamente el ahorro de la meta. El balance se calcula con los ingresos y gastos registrados, por lo que no descuenta automáticamente los abonos.
+Los movimientos y las metas se guardan en `localStorage` de cada navegador. Se conservan al recargar y cada navegador.
 
 **Restaurar ejemplo** reemplaza los movimientos y las metas guardados en ese navegador por los datos iniciales de demostración.
 
-## 9. Estructura del proyecto
+## 8. Estructura del proyecto
 
 ```text
 finanzaflow-proyecto-final/
@@ -127,7 +111,7 @@ finanzaflow-proyecto-final/
 - `public/` contiene los recursos estáticos, incluido el logo de CUCEI.
 - `docs/capturas/` guarda las evidencias visuales y `README.md` describe el proyecto y las pruebas.
 
-## 10. Instrucciones para instalar y ejecutar
+## 9. Instrucciones para instalar y ejecutar
 
 Instala Git y Node.js con npm. Para reproducir el entorno de prueba, usa Node.js 24 y ejecuta los siguientes comandos.
 
@@ -149,7 +133,7 @@ npm run build
 
 Para iniciar la versión compilada, ejecuta `npm run start` después de que termine `npm run build`.
 
-## 11. Capturas de pantalla y evidencias
+## 10. Capturas de pantalla y evidencias
 
 Las capturas de la aplicación usan datos ficticios. Puedes explorar las cuatro pantallas en la [aplicación publicada en Vercel](https://finanzaflow-proyecto-final.vercel.app/).
 
@@ -210,6 +194,4 @@ Historial público de la rama `main` con los siete commits del equipo.
 
 ## 12. Conclusiones del equipo
 
-El proyecto reúne cuatro módulos que comparten sus datos mediante un contexto común. Las pruebas verificaron que un cambio en los movimientos se reflejara en el Dashboard, que las metas llevaran su propio avance y que los registros permanecieran disponibles al recargar en el mismo navegador.
-
-GitHub permitió seguir las aportaciones del equipo. El uso de IA durante el desarrollo ayudó a revisar validaciones de importes, prevenir duplicados y comprobar las pantallas. Los commits y las evidencias documentan el trabajo con componentes, persistencia local y pruebas de integración.
+El proyecto reúne cuatro módulos que comparten sus datos mediante un contexto común. Las pruebas verificaron que un cambio en los movimientos se reflejara en el Dashboard, que las metas llevaran su propio avance y que los registros permanecieran disponibles al recargar en el mismo navegador. GitHub permitió seguir las aportaciones del equipo. 
