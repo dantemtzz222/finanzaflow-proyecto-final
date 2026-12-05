@@ -175,12 +175,6 @@ Vista móvil de Metas con una meta completada y dos activas.
 
 ![Vista móvil del formulario y las tarjetas de metas de ahorro](docs/capturas/vista-movil.png)
 
-### Colaboración en GitHub
-
-Historial público de la rama `main` con los siete commits del equipo.
-
-![Historial público de GitHub con los commits de Viviana, Laura y Dante](docs/capturas/commits-equipo.png)
-
 ### Pruebas finales
 
 | Prueba | Resultado observado |
